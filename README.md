@@ -4,12 +4,12 @@
 
 **CS student · J-rock &amp; metal listener · TypeScript developer**
 
-<img src="./spotify-tv.svg?v=1796655851" width="820" alt="Rendered 3D room where a CRT television shows what I am listening to right now" />
+<img src="./spotify-tv.svg?v=1796703389" width="820" alt="Rendered 3D room where a CRT television shows what I am listening to right now" />
 
-<sub>Bangkok 29°C CLEAR · CH-07 LANG STATS · on the wall: WagakkiBand · rebuilt in 3D every 10 min by GitHub Actions</sub>
+<sub>Bangkok 32°C RAIN · CH-05 NOW PLAYING · on the wall: WagakkiBand · rebuilt in 3D every 10 min by GitHub Actions</sub>
 
 [GitHub · @LynchzDEV](https://github.com/LynchzDEV)
 
-<sub>Last sync: Dec 7, 2026, 10:04 PM</sub>
+<sub>Last sync: Dec 8, 2026, 11:16 AM</sub>
 
 </div>
